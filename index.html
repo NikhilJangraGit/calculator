@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator with Backspace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+    <input type="text" class="display" id="display" disabled />
+    <div class="buttons">
+        <button onclick="clearDisplay()" id="clear">C</button>
+        <button onclick="backspace()" id="backspace">←</button>
+        <button onclick="append('/')" id="divide">/</button>
+        <button onclick="append('*')" id="multiply">*</button>
+        <button onclick="append('7')" id="seven">7</button>
+        <button onclick="append('8')" id="eight">8</button>
+        <button onclick="append('9')" id="nine">9</button>
+        <button onclick="append('-')" id="subtract">-</button>
+        <button onclick="append('4')" id="four">4</button>
+        <button onclick="append('5')" id="five">5</button>
+        <button onclick="append('6')" id="six">6</button>
+        <button onclick="append('+')" id="plus">+</button>
+        <button onclick="append('1')" id="one">1</button>
+        <button onclick="append('2')" id="two">2</button>
+        <button onclick="append('3')" id="three">3</button>
+        <button onclick="calculate()" id="equal">=</button>
+        <button onclick="append('0')" id="zero">0</button>
+        <button onclick="append('.')">.</button>
+    </div>
+</div>
+<script src="./script.js"></script>
+</body>
+</html>
